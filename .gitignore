@@ -1,0 +1,10 @@
+# C++ build artifacts
+*.o
+*.out
+*.exe
+a.out
+main
+
+# Build directories
+build/
+dist/
